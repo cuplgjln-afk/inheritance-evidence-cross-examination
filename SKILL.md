@@ -49,7 +49,7 @@ description: 为中国大陆继承纠纷生成、审查和补强举证清单与�
 
 ### 3. 检索参考框架
 
-先在 [evidence-framework.md](references/evidence-framework.md) 中按争议模块、待证事实或证据类型定位相关段落。需要原资料中的具体证据名称和质证角度时，再以关键词检索第一批 [source-material-ocr.md](references/source-material-ocr.md) 和第二批 [source-material-ocr-part2.md](references/source-material-ocr-part2.md)，只读取命中段落及必要上下文。
+先在 [evidence-framework.md](references/evidence-framework.md) 中按争议模块、待证事实或证据类型定位相关段落。需要原资料中的具体证据名称和质证角度时，再以关键词检索合并资料 [source-material-ocr.md](references/source-material-ocr.md)，只读取命中段落及必要上下文；该文件以“第一批资料”和“第二批资料”分段。
 
 OCR 可能存在错字、漏字和表格串行，不得直接用于法条、日期、金额、案号或专有名词的最终引用。参考材料用于发现证据类型、证据链和攻防角度，不是固定答案，也不替代现行法检索及个案论证。用户材料与参考材料冲突时，以经核验的个案事实和现行法律为准。
 
