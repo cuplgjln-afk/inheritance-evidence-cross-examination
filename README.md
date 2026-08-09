@@ -39,8 +39,7 @@ inheritance-evidence-cross-examination/
 │   └── openai.yaml                   # 接口配置
 └── references/
     ├── evidence-framework.md         # 证据分析框架
-    ├── source-material-ocr.md        # 第一批原始资料 OCR 参考
-    └── source-material-ocr-part2.md  # 第二批原始资料 OCR 参考
+    └── source-material-ocr.md        # 两批原始资料的合并 OCR 参考
 ```
 
 ## 许可证
